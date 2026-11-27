@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <img width="1536" height="1024" alt="photo_2026-11-26_02-37-22" src="https://github.com/user-attachments/assets/8b20c03e-d267-4764-90aa-df472c2981c0" />
   <img src="images/sscm-logo.png" alt="SSCM Logo" width="180">
 </p>
 
