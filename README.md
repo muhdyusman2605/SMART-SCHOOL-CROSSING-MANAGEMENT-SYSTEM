@@ -6,7 +6,8 @@
 </p>
 
 <p align="center">
-  <img src="images/sscm-logo.png" alt="SSCM Logo" width="180">
+ <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b79a01c2-50d1-44a2-8287-8cacdc453dec" />
+
 </p>
 
 <p align="center">
@@ -471,17 +472,17 @@ SSCM/
 
 ### SSCM Prototype
 
-![SSCM Prototype](images/sscm-prototype.jpg)
+<img width="375" height="666" alt="ca4bce38-b47d-4203-a4cd-4c697b780839-removebg-preview" src="https://github.com/user-attachments/assets/ba243a91-e16d-499a-acb3-96b53c6dafe4" />
 
 ### System Architecture
 
-![SSCM System Architecture](images/system-architecture.png)
+<img width="305" height="300" alt="image" src="https://github.com/user-attachments/assets/e0f0f4e6-ce39-4173-8544-f992704c4d77" />
+
 
 ### Node-RED Dashboard
 
-![SSCM Dashboard](images/dashboard-preview.png)
+<img width="855" height="452" alt="image" src="https://github.com/user-attachments/assets/89744670-147e-4b2e-86d3-6f681695938a" />
 
-*Replace the image paths with the actual images uploaded to this repository.*
 
 ---
 
