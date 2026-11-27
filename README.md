@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img width="1536" height="1024" alt="photo_2026-11-26_02-37-22" src="https://github.com/user-attachments/assets/8b20c03e-d267-4764-90aa-df472c2981c0" />
+  <img src="images/sscm-logo.png" alt="SSCM Logo" width="180">
 </p>
 
 <p align="center">
@@ -407,4 +407,155 @@ The current SSCM prototype has several limitations:
 
 ---
 
-# 14.
+# 14. Future Improvements | Cadangan Penambahbaikan
+
+Potential future developments include:
+
+- Improved AI hand gesture recognition accuracy.
+- Additional pedestrian input methods.
+- Enhanced accessibility for users with disabilities.
+- Improved environmental lighting compensation.
+- Remote system monitoring and notifications.
+- Advanced fault detection and alarm management.
+- Industrial-grade enclosure and weather protection.
+- Extended testing in actual school crossing environments.
+
+---
+
+# 15. Repository Structure | Struktur Repository
+
+Suggested GitHub repository structure:
+
+```text
+SSCM/
+│
+├── README.md
+│
+├── images/
+│   ├── sscm-logo.png
+│   ├── sscm-prototype.jpg
+│   ├── system-architecture.png
+│   ├── block-diagram.png
+│   └── dashboard-preview.png
+│
+├── raspberry-pi/
+│   ├── main.py
+│   ├── gesture_recognition.py
+│   ├── gpio_control.py
+│   └── requirements.txt
+│
+├── plc/
+│   ├── ladder-logic/
+│   └── plc-documentation/
+│
+├── mqtt/
+│   └── mqtt-configuration.md
+│
+├── node-red/
+│   ├── flows.json
+│   └── dashboard/
+│
+├── documentation/
+│   ├── system-design/
+│   ├── testing/
+│   └── user-manual/
+│
+└── LICENSE
+```
+
+*Note: This is a suggested repository structure. Modify it according to the actual files included in your GitHub repository.*
+
+---
+
+# 16. Project Gallery | Galeri Projek
+
+### SSCM Prototype
+
+![SSCM Prototype](images/sscm-prototype.jpg)
+
+### System Architecture
+
+![SSCM System Architecture](images/system-architecture.png)
+
+### Node-RED Dashboard
+
+![SSCM Dashboard](images/dashboard-preview.png)
+
+*Replace the image paths with the actual images uploaded to this repository.*
+
+---
+
+# 17. Project Information | Maklumat Projek
+
+| Item | Details |
+|---|---|
+| Project Name | Smart School Crossing Management (SSCM) |
+| Project Category | Mechatronics Engineering |
+| Project Type | Final Year Project |
+| Institution | ADTEC Kulim |
+| Main Controller | Omron CP1H PLC |
+| Processing Unit | Raspberry Pi 4 Model B |
+| Main Technology | AI Vision, PLC Automation and IoT |
+| Programming | Python and PLC Ladder Logic |
+| Monitoring Platform | Node-RED |
+| Communication Protocol | MQTT |
+| Development Status | Prototype |
+
+### Project Developer
+
+**Muhammad Yusman bin Mohd Yasrid**
+
+Diploma in Mechatronics Engineering  
+ADTEC Kulim
+
+---
+
+# 18. Safety Disclaimer | Penafian Keselamatan
+
+**English**
+
+SSCM is an academic engineering prototype developed for educational, research and demonstration purposes. It is not certified for direct deployment on public roads.
+
+Actual traffic control applications require professional engineering assessment, regulatory approval, fail-safe mechanisms and compliance with applicable road traffic and electrical safety standards.
+
+**Bahasa Melayu**
+
+SSCM merupakan prototaip kejuruteraan akademik yang dibangunkan untuk tujuan pendidikan, penyelidikan dan demonstrasi. Sistem ini belum diperakui untuk digunakan secara langsung di jalan raya awam.
+
+Aplikasi kawalan trafik sebenar memerlukan penilaian kejuruteraan profesional, kelulusan pihak berkuasa, mekanisme keselamatan gagal-selamat serta pematuhan terhadap piawaian keselamatan elektrik dan peraturan lalu lintas yang berkaitan.
+
+---
+
+# 19. Acknowledgement | Penghargaan
+
+This project represents the integration of mechatronics engineering, industrial automation, artificial intelligence and Internet of Things technologies.
+
+Special appreciation is extended to the lecturers, supervisors, technical personnel and individuals who contributed their knowledge, guidance and support throughout the development of the SSCM project.
+
+Projek ini merupakan hasil integrasi bidang kejuruteraan mekatronik, automasi industri, kecerdasan buatan dan teknologi Internet of Things.
+
+Setinggi-tinggi penghargaan diberikan kepada para pensyarah, penyelia, tenaga teknikal serta semua pihak yang telah memberikan ilmu, bimbingan dan sokongan sepanjang pembangunan projek SSCM.
+
+---
+
+# 20. License
+
+This repository is intended for academic and educational purposes.
+
+Copyright (c) 2026 Muhammad Yusman bin Mohd Yasrid.
+
+Please contact the project developer before redistributing or using project materials for commercial purposes.
+
+---
+
+<p align="center">
+  <strong>SMART SCHOOL CROSSING MANAGEMENT (SSCM)</strong>
+  <br>
+  <em>Intelligent Technology for Safer Pedestrian Crossings.</em>
+  <br>
+  <em>Teknologi Pintar untuk Lintasan Pejalan Kaki yang Lebih Selamat.</em>
+</p>
+
+<p align="center">
+  Developed at ADTEC Kulim | 2026
+</p>
