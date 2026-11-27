@@ -1,0 +1,54 @@
+[
+    {
+        "id": "d631248c26a9c5ce",
+        "type": "mqtt in",
+        "z": "70e27812b5af2b57",
+        "name": "MQTT sscm/data",
+        "topic": "sscm/data",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "broker_sscm",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 140,
+        "y": 120,
+        "wires": [
+            [
+                "c84617cad96a29af"
+            ]
+        ]
+    },
+    {
+        "id": "broker_sscm",
+        "type": "mqtt-broker",
+        "name": "Mosquitto (Raspberry Pi)",
+        "broker": "10.148.4.52",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "15",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    }
+]
