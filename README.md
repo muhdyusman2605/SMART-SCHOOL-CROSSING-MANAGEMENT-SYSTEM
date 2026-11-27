@@ -476,7 +476,8 @@ SSCM/
 
 ### System Architecture
 
-<img width="305" height="300" alt="image" src="https://github.com/user-attachments/assets/e0f0f4e6-ce39-4173-8544-f992704c4d77" />
+<img width="1787" height="803" alt="image" src="https://github.com/user-attachments/assets/efcec98f-fef3-4d92-8b9b-10561f4eed29" />
+
 
 
 ### Node-RED Dashboard
